@@ -1,0 +1,16 @@
+{
+    "version": "1.2.1",
+    "template_repo": {
+        "url": "https://github.com/elm-messenger/messenger-templates.git",
+        "tag": ""
+    },
+    "auto_commit": false,
+    "use_cdn": false,
+    "use_min": false,
+    "scenes": {
+        "Game": {
+            "raw": false
+        }
+    },
+    "sceneprotos": {}
+}
